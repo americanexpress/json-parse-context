@@ -31,7 +31,7 @@
   "homepage": "https://github.com/americanexpress/json-parse-context#readme",
   "dependencies": {
     "ansicolors": "^0.3.2",
-    "cardinal": "^2.1.1"
+    "cardinal": "npm:@stackline/cardinal@1.0.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.1.0",
